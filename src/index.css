@@ -6,8 +6,8 @@
 }
 
 body {
-  background-color: #121212;
-  color: white;
+   margin: 0;
+  min-height: 100vh;
 }
 
 .app {
@@ -27,9 +27,14 @@ body {
   margin-bottom: 10px;
 }
 
-.header p {
+.app.light .header p {
+  color: #333;
+}
+
+.app.dark .header p {
   color: #bdbdbd;
 }
+
 
 /* Search Bar */
 
@@ -92,6 +97,11 @@ body {
   border-radius: 10px;
   overflow: hidden;
   transition: transform 0.3s;
+}
+
+.app.light .movie-card {
+  background-color: #f1f1f1;
+  color: black;
 }
 
 .movie-card:hover {
@@ -214,4 +224,34 @@ body {
   .search-box button {
     border-radius: 8px;
   }
+}
+.header button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #e50914;
+  color: white;
+  font-size: 15px;
+}
+.app {
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+/* Dark Theme */
+
+.app.dark {
+  background-color: #121212;
+  color: white;
+}
+
+
+/* Light Theme */
+
+.app.light {
+  background-color: #ffffff;
+  color: black;
 }
